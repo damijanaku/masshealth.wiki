@@ -3,13 +3,14 @@
 
 # Whole architecture
 
+```
 ┌─────────────────────────────────────────────────────────────┐
-│                     Mobile Application                       │
+│                     Mobile Application                      │
 │  (iOS/Android - Flutter/React Native/Native)                │
-│  - Exercise tracking                                         │
-│  - Location sharing                                          │
-│  - Real-time friend updates                                  │
-│  - Bluetooth microcontroller connection                      │
+│  - Exercise tracking                                        │
+│  - Location sharing                                         │
+│  - Real-time friend updates                                 │
+│  - Bluetooth microcontroller connection                     │
 └──────────┬──────────────────────────────┬───────────────────┘
            │                              │
            │ REST/GraphQL                 │ MQTT over WSS
@@ -27,22 +28,23 @@
              │ Read/Write
              │
     ┌────────▼─────────────────────────────────────────┐
-    │              Supabase                             │
-    │  - PostgreSQL Database                            │
-    │  - Realtime Subscriptions (Alternative to MQTT)   │
-    │  - Storage (exercise videos/images)               │
-    │  - Row Level Security                             │
-    └────────┬──────────────────────────────────────────┘
+    │              Supabase                            │
+    │  - PostgreSQL Database                           │
+    │  - Realtime Subscriptions (Alternative to MQTT)  │
+    │  - Storage (exercise videos/images)              │
+    │  - Row Level Security                            │
+    └────────┬─────────────────────────────────────────┘
              │
              │ Query/Aggregate
              │
     ┌────────▼────────────────────────────────┐
     │     React Admin Dashboard               │
     │     (Vercel Deployment)                 │
-    │                                          │
+    │                                         │
     │  - Authentication (admin only)          │
     │  - Map visualization (Mapbox/Leaflet)   │
     │  - Analytics dashboards                 │
     │  - User statistics                      │
     │  - Rivalry monitoring                   │
-    └──────────────────────────────────────────┘
+    └─────────────────────────────────────────┘
+```
