@@ -30,7 +30,6 @@ Use the following pages to explore the project:
 
 - [Getting Started](./Getting-Started.md)
 - [System Architecture](./System-Architecture.md)
-- [API Reference](./API-Reference.md)
 
 ---
 
